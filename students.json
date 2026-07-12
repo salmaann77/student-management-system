@@ -1,0 +1,30 @@
+[
+    {
+        "name": "sahi",
+        "id": "001",
+        "age": 15,
+        "course": "12",
+        "marks": 12
+    },
+    {
+        "name": "niya",
+        "id": "002",
+        "age": 16,
+        "course": "bca",
+        "marks": 91
+    },
+    {
+        "name": "minha",
+        "id": "003",
+        "age": 13,
+        "course": "bba",
+        "marks": 97
+    },
+    {
+        "name": "cristiano ronaldo",
+        "id": "004",
+        "age": 15,
+        "course": "ec",
+        "marks": 46
+    }
+]
